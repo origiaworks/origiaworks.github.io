@@ -398,5 +398,12 @@
     "edition": "SEQUENCE",
     "rec_season": "REC_003",
     "youtube_id": "fHM7D36nElM"
+  },
+  "Pari_Mutuel": {
+    "title": "パリミュチュエル",
+    "release": "2026.12.02",
+    "architect": "ROSE",
+    "edition": "OVERLOAD",
+    "rec_season": "REC_003"
   }
 }
