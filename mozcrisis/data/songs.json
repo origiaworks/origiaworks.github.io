@@ -401,7 +401,7 @@
   },
   "Pari_Mutuel": {
     "title": "パリミュチュエル",
-    "release": "2026.12.02",
+    "release": "2026.12.03",
     "architect": "ROSE",
     "edition": "OVERLOAD",
     "rec_season": "REC_003"
