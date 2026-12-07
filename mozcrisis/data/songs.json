@@ -405,5 +405,19 @@
     "architect": "ROSE",
     "edition": "OVERLOAD",
     "rec_season": "REC_003"
+  },
+  "Dopagaki_Aldente": {
+    "title": "ドパガキアルデンテ",
+    "release": "2026.12.07",
+    "architect": "ROSE",
+    "edition": "OVERLOAD",
+    "rec_season": "REC_003"
+  },
+  "Rabbit_Hole": {
+    "title": "ラビットホール",
+    "release": "2026.12.07",
+    "architect": "ROSE",
+    "edition": "OVERLOAD",
+    "rec_season": "REC_003"
   }
 }

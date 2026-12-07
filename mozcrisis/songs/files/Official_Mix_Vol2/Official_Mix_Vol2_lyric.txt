@@ -1,24 +1,10 @@
-① COLD FRAME
-② TIMEKILLER
-③ デジタルタトゥー
-④ シャニムニ
-⑤ カンストロ
-⑥ MONSTRUM
-⑦ Bloom Proudly
-⑧ Rewrite the Ending
-⑨ ONE SHOT ONE KILL
-⑩ Love Bugs the World
-⑪ Turning Point
-⑫ Show Me Everything
-⑬ FIRE ON
-⑭ Shooting Me
-⑮ Geometric Resonance
-⑯ echo $me
-⑰ Let Me Hear
-⑱ Glitched Boot Sequence
-⑲ echo $me
-⑳ SYNCHRONIZE
-㉑ RESONATE
-㉒ ステラストリアス
-㉓ レイメイエレクトロ
-㉔ Life Is Beautiful
+① 一騎当千
+② 雷鼓
+③ 影縫い
+④ 天空海闊
+⑤ 君の詩、花と舞う。
+⑥ オボロヅキヨ
+⑦ 白刃
+⑧ 君といふ花
+⑨ 鏡花水月
+
