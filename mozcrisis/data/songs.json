@@ -419,5 +419,13 @@
     "architect": "ROSE",
     "edition": "OVERLOAD",
     "rec_season": "REC_003"
+  },
+  "Official_Mix_Vol2": {
+    "title": "Official Mix Vol2",
+    "release": "2026.12.10",
+    "architect": "JIWOO",
+    "edition": "SEQUENCE",
+    "rec_season": "REC_003",
+    "youtube_id": "D_M1xeba1lk"
   }
 }
