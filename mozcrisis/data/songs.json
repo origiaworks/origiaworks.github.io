@@ -428,17 +428,17 @@
     "rec_season": "REC_003",
     "youtube_id": "D_M1xeba1lk"
   },
-  "SUBLIME": {
-    "title": "SUBLIME",
-    "release": "2026.12.13",
-    "architect": "ROSE",
-    "edition": "OVERLOAD",
-    "rec_season": "REC_003"
-  },
   "ANOMALOUS": {
     "title": "アノマラス",
     "release": "2026.12.13",
     "architect": "ROSE",
+    "edition": "DYSTOPIA",
+    "rec_season": "REC_003"
+  },
+  "SUBLIME": {
+    "title": "SUBLIME",
+    "release": "2026.12.13",
+    "architect": "ROSE / JIWOO",
     "edition": "OVERLOAD",
     "rec_season": "REC_003"
   }
