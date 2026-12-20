@@ -441,5 +441,12 @@
     "architect": "ROSE / JIWOO",
     "edition": "OVERLOAD",
     "rec_season": "REC_003"
+  },
+  "Tenkuu_Kaikatsu": {
+    "title": "天空海闊",
+    "release": "2026.12.20",
+    "architect": "ROSE / YODO",
+    "edition": "ZANSHIN",
+    "rec_season": "REC_003"
   }
 }
