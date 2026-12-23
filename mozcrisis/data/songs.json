@@ -448,5 +448,12 @@
     "architect": "ROSE / YODO",
     "edition": "ZANSHIN",
     "rec_season": "REC_003"
+  },
+  "OS_Saikidou": {
+    "title": "オーエス☆再起動",
+    "release": "2026.12.23",
+    "architect": "ORIGIAWORKS",
+    "edition": "CLASSIC",
+    "rec_season": "REC_003"
   }
 }
