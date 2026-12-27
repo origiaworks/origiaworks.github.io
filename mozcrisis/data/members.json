@@ -259,5 +259,34 @@
     ],
     "bio": "元ボカロP、元ベーシスト、元ラッパーなど無駄に豊富な音楽キャリアを経て、現在は「ORIGIAWORKS」に所属し、MOZCRISISのプロデューサー兼アレンジャー、さらにプロモーションまで担当する。常時ムダに不機嫌な女性パワハラ上司。淀には無意識に当たりが強くスパルタ。一方、なぜかジウに対しては全人類が引くほど極端に甘い。「そういう見解もあるよな。」が口癖。日々メンバーに理不尽な無茶振りを連発するが、その実誰よりもMOZCRISISの音楽を愛してやまない。",
     "gear": "Outfit: Business casual / Tool: 進行管理バインダー / Bass: Black Jazz Bass"
+  },
+  "lily": {
+    "name": "リリー",
+    "realName": "クロエ・Ｌ・ヴェイル",
+    "role": "ATHENA Representative / Leader",
+    "cv": "VOICEVOX:小夜/SAYO",
+    "voiceFile": "lily_voice.mp3",
+    "color": "#e2e8f0",
+    "quote": "「我々は、あなた方のバンドごっこに付き合うほど、ヒマではないのですよ。」",
+    "specs": [
+      {
+        "label": "INTELLECT",
+        "value": "IQ 180 (Supreme Genius)"
+      },
+      {
+        "label": "ORGANIZATION",
+        "value": "高IQ団体「ATHENA」代表"
+      },
+      {
+        "label": "TITLE",
+        "value": "Resilient Offensive Security Engine 開発責任者"
+      },
+      {
+        "label": "CREED",
+        "value": "正義のためなら手段を選ばない"
+      }
+    ],
+    "bio": "イギリスの高IQ団体「ATHENA（アテナ）」の頂点に君臨する若きリーダー。ローズを上回るIQ 180を誇る圧倒的な頭脳派で、次世代セキュリティプログラム『Resilient Offensive Security Engine』の開発責任者という顔を持つ。常に知的で冷静沈着、自らの信じる「正義」のためなら手段を選ばない冷徹な一面を持つ。",
+    "gear": "Outfit: Pure White High-Neck Dress / Belongings: ATHENA Tablet / Secret: 隠された真実"
   }
 }

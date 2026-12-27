@@ -24,7 +24,7 @@ DATA_DIR = os.path.join(BASE_DIR, "data")
 # ==========================================
 SITE_URL = "https://origiaworks.github.io/mozcrisis/"
 SITE_NAME = "MOZCRISIS"
-DEFAULT_OG_IMAGE = "ogp.jpg"
+DEFAULT_OG_IMAGE = "img/ogp.jpg"
 
 
 def esc(value):
@@ -227,8 +227,6 @@ DISCOGRAPHY_HTML_TEMPLATE = """<!DOCTYPE html>
         .song-info {{ padding: 10px; box-sizing: border-box; }}
         .song-meta {{ font-family: var(--code-font); font-size: 0.55rem; color: var(--main-red); margin-bottom: 2px; display: block; }}
         .song-title {{ font-size: 0.8rem; font-weight: bold; color: #fff; display: block; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }}
-        
-        footer {{ background: #050505; padding: 40px 20px; text-align: center; border-top: 1px solid #1a1a1a; font-family: var(--code-font); font-size: 0.7rem; color: #555; }}
         
         @media (max-width: 768px) {{ 
             .container {{ padding: 80px 12px 30px; }} 
@@ -784,15 +782,6 @@ AUDIO_DRAMA_HTML_TEMPLATE = """<!DOCTYPE html>
             width: 100%;
             height: 100%;
             border: 0;
-        }}
-
-        footer {{
-            text-align: center;
-            padding: 60px 20px;
-            border-top: 1px solid #222;
-            color: #444;
-            font-size: 0.7rem;
-            font-family: var(--code-font);
         }}
 
         @media (max-width: 768px) {{

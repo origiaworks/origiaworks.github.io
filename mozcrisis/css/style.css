@@ -480,10 +480,12 @@ hr {
 
 /* Footer */
 footer {
-    background: #050505;
-    padding: 60px 20px;
     text-align: center;
-    border-top: 1px solid #1a1a1a;
+    padding: 60px 20px;
+    border-top: 1px solid #222;
+    color: #444;
+    font-size: 0.7rem;
+    font-family: var(--code-font);
 }
 
 .disclaimer-text {
